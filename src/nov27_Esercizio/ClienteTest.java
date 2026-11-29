@@ -7,8 +7,8 @@ public class ClienteTest {
 		
 		mioCliente.ID = 57494;
 		mioCliente.nuovo = true;
-		mioCliente.totaleAcquisti = 56.89;
-		
+		mioCliente.totaleAcquisti2 = 0.0;
+		mioCliente.totaleAcquisti1 = 239.56;
 		mioCliente.stampaScheda();
 	}
 
