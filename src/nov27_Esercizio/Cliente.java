@@ -3,8 +3,8 @@ package nov27_Esercizio;
 public class Cliente {
 	public int ID;
 	public boolean nuovo;
-	public double totaleAcquisti1;
-	public double totaleAcquisti2;
+	public double totaleAcquisti1; // scontrino cliente preesistente
+	public double totaleAcquisti2; // scontrino cliente nuovo
 	
 	public void stampaScheda() {
 		
