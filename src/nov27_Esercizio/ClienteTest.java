@@ -6,7 +6,9 @@ public class ClienteTest {
 		Cliente mioCliente = new Cliente();
 		
 		mioCliente.ID = 57494;
-		mioCliente.totaleAcquisti = 239.56;
+		mioCliente.nuovo = true;
+		mioCliente.totaleAcquisti = 235.9;
+		
 		mioCliente.stampaScheda();
 	}
 

@@ -11,10 +11,10 @@ public class Cliente {
 		
 		System.out.println("ID cliente: " + ID);
 		
-		if (totaleAcquisti == 0) {
+		if (totaleAcquisti == 0.0) {
 			System.out.println("Tipo cliente: nuovo");
 			System.out.println("Acquisti totali: " + totaleAcquisti + "€");
-		} else if (totaleAcquisti > 0){
+		} else if (totaleAcquisti > 0.0){
 			System.out.println("Tipo cliente: preesistente");
 			System.out.println("Acquisti totali: " + totaleAcquisti + "€");
 		}
