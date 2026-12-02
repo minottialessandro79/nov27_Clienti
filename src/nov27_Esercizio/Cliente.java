@@ -3,8 +3,7 @@ package nov27_Esercizio;
 public class Cliente {
 	public int ID;
 	public boolean nuovo;
-	public double totaleAcquisti1; // scontrino cliente preesistente
-	public double totaleAcquisti2; // scontrino cliente nuovo
+	public double totaleAcquisti = 0.0;
 	
 	public void stampaScheda() {
 		
@@ -12,12 +11,12 @@ public class Cliente {
 		
 		System.out.println("ID cliente: " + ID);
 		
-		if (nuovo == true) {
+		if (totaleAcquisti == 0) {
 			System.out.println("Tipo cliente: nuovo");
-			System.out.println("Acquisti totali: " + totaleAcquisti2 + "€");
-		} else if (nuovo == false){
+			System.out.println("Acquisti totali: " + totaleAcquisti + "€");
+		} else if (totaleAcquisti > 0){
 			System.out.println("Tipo cliente: preesistente");
-			System.out.println("Acquisti totali: " + totaleAcquisti1 + "€");
+			System.out.println("Acquisti totali: " + totaleAcquisti + "€");
 		}
 	}
 }
